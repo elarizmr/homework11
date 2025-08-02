@@ -1,0 +1,140 @@
+$bg-color: #000;
+$text-color: #fff;
+$highlight: #00ff66;
+$input-bg: #222;
+$icon-color: #fff;
+$radius: 12px;
+$spacing: 20px;
+
+body {
+  background: $bg-color;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: $bg-color;
+
+  .logo {
+  position: relative;
+  font-size: 28px;
+  font-weight: 600;
+  color: #fff;
+
+  .subtext {
+    position: absolute;
+    top: -10px;
+    right: -30px;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 400;
+  }
+}
+
+
+  .search-bar {
+    flex: 1;
+    margin: 0 $spacing;
+    max-width: 200px;
+
+    display: flex;
+    align-items: center;
+    background-color: $input-bg;
+    border-radius: $radius;
+    padding: 5px 15px;
+
+    input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: $text-color;
+      font-size: 14px;
+
+      &:focus {
+        outline: none;
+      }
+    }
+
+    button {
+      background: none;
+      border: none;
+      color: $icon-color;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    a {
+      color: $text-color;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+
+      &:hover {
+        color: rgb(24, 212, 165);
+      }
+
+      &.active {
+        color: rgb(24, 212, 165);
+        font-weight: 600;
+      }
+    }
+
+    .get-started {
+      background-color: grey;
+      color: white;
+      border: none;
+      border-radius: $radius / 2;
+      padding: 8px 18px;
+      margin-left: 15px;
+      cursor: pointer;
+      font-size: 14px;
+
+      &:hover {
+        background-color: rgb(24, 212, 165);
+        color: black;
+      }
+    }
+  }
+
+  .icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    i {
+      font-size: 18px;
+      color: gray;
+      cursor: pointer;
+      transition: color 0.3s;
+      &:hover {
+        color: rgb(184, 178, 178);
+        }
+      }
+      .badge {
+    position: relative;     // <-- əsas bu vacibdir!
+    top: -10px;              // ikonun yuxarısına çıxar
+    right: -12px;            // sağ kənarına çək
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+    font-weight: bold;
+    line-height: 1;
+  }
+
+    } 
+   }
+
+
+
+
